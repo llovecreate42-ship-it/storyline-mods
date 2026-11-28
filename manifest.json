@@ -1,5 +1,5 @@
 {
-  "version": 1795869141641,
+  "version": 1795869144662,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -204,6 +204,10 @@
     {
       "name": "letsdo-vinery-neoforge-1.5.6.jar",
       "sha256": "7e5e4e901a599a499bd510490ec12e72e8547e53b61790778fa7848852c451ec"
+    },
+    {
+      "name": "melody_neoforge_1.0.10_MC_1.21.jar",
+      "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871"
     },
     {
       "name": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
