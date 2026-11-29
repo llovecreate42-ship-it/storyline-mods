@@ -1,5 +1,5 @@
 {
-  "version": 1795970016275,
+  "version": 1795970102201,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -116,10 +116,6 @@
     {
       "name": "epic-knights-1.21.1-neoforge-10.17.jar",
       "sha256": "4ee72a5d58f926f0d34a0c6add8a011b27e3a150f45da3212feeb0c02fcab09b"
-    },
-    {
-      "name": "examplemod-1.0.0.jar",
-      "sha256": "7ff8b90976df529e96b71546cc5a094ad4f3249b19fc1acfa1743fe3a80c7049"
     },
     {
       "name": "fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
