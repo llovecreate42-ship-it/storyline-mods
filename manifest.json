@@ -1,5 +1,5 @@
 {
-  "version": 1795953744022,
+  "version": 1795954140510,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -136,10 +136,6 @@
     {
       "name": "ferritecore-7.0.3-neoforge.jar",
       "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
-    },
-    {
-      "name": "fm_config_loader-1.0.0.jar",
-      "sha256": "a9af36a9ea325d508847de1e3c8291f0002dff31da7e87e359801c69b0eb3233"
     },
     {
       "name": "ftb-chunks-neoforge-2101.1.24.jar",
