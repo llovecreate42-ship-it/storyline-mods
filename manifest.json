@@ -1,5 +1,5 @@
 {
-  "version": 1795970507571,
+  "version": 1795971398149,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -296,10 +296,6 @@
     {
       "name": "worldedit-mod-7.3.8.jar",
       "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca"
-    },
-    {
-      "name": "worldpassword-1.0.0.jar",
-      "sha256": "5a090bb603028090c8a856c7f9493aa769938c61aed05cb84c5a2d7732b50f6f"
     }
   ]
 }
