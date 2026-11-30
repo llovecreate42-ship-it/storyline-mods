@@ -1,5 +1,5 @@
 {
-  "version": 1796068089949,
+  "version": 1796068181930,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -120,10 +120,6 @@
     {
       "name": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
       "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914"
-    },
-    {
-      "name": "epic x parcool-neoforge-21.0.0-1.21.1.jar",
-      "sha256": "cb8cd4f6d95f2a0b6e82beab117e36aa1933bdc4693d686395ccd4640e02929d"
     },
     {
       "name": "epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
