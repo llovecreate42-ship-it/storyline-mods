@@ -1,5 +1,5 @@
 {
-  "version": 1796063559935,
+  "version": 1796063564168,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -300,6 +300,10 @@
     {
       "name": "worldedit-mod-7.3.8.jar",
       "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca"
+    },
+    {
+      "name": "YouDied-neoforge-1.21-4.0.0.19.jar",
+      "sha256": "823267b5861bd8e7e86b4774767e107277531d4bbcba0a51361b9e22b9f376ac"
     }
   ]
 }
