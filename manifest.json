@@ -1,5 +1,5 @@
 {
-  "version": 1796063035335,
+  "version": 1796063550489,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -48,6 +48,10 @@
     {
       "name": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
       "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759"
+    },
+    {
+      "name": "corpse-neoforge-1.21.1-1.1.22.jar",
+      "sha256": "3733d86452b9ac572e924c2946e15e6b7052cc8fc990911f1c79b36ac3651b9f"
     },
     {
       "name": "CraftTweaker-neoforge-1.21.1-21.0.38.jar",
