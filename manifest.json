@@ -1,5 +1,5 @@
 {
-  "version": 1796063564168,
+  "version": 1796063694674,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -88,6 +88,10 @@
     {
       "name": "createbigcannons-5.11.7+mc.1.21.1.jar",
       "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
+    },
+    {
+      "name": "createmetallurgy-1.0.3-1.21.1.jar",
+      "sha256": "8f1c30c9f800c367a40715e8e6662f736f4547737987dfc30c10172b89b5d93f"
     },
     {
       "name": "curios-neoforge-9.6.1+1.21.1.jar",
