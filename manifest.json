@@ -1,5 +1,5 @@
 {
-  "version": 1796021152691,
+  "version": 1796021158248,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -276,6 +276,10 @@
     {
       "name": "sable-photomancy-1.0.1.jar",
       "sha256": "1d0805f537f27ce3160488331755497417514a3dfb30d5ca3fdca1b000e7e920"
+    },
+    {
+      "name": "skilltree-1.0.3.jar",
+      "sha256": "27a701f4794042cf3c475df4bb930e22c02413da78c580a32dbb36a54515a4e2"
     },
     {
       "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
