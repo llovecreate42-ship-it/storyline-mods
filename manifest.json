@@ -1,5 +1,5 @@
 {
-  "version": 1796063550489,
+  "version": 1796063553910,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -236,6 +236,10 @@
     {
       "name": "moonlight-1.21.1-3.8.5-neoforge.jar",
       "sha256": "dbba1d1a3af835356c8504dee2adc2fc18d1141fbd0c93dfe08c0951e21a48e0"
+    },
+    {
+      "name": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b"
     },
     {
       "name": "ParCool-1.21.1-4.0.2.0.jar",
