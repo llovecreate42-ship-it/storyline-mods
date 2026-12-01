@@ -1,5 +1,5 @@
 {
-  "version": 1796068358739,
+  "version": 1796111797580,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -20,6 +20,10 @@
     {
       "name": "athena-neoforge-1.21.1-4.0.6.jar",
       "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5"
+    },
+    {
+      "name": "backpacked-neoforge-1.21.1-3.0.5.jar",
+      "sha256": "203f673ec7ea9e805ef10aff2725d770e0d9fba7add801dec5e31b312b419c01"
     },
     {
       "name": "BetterPingDisplay-1.21.1-1.1.jar",
