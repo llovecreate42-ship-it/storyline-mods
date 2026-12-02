@@ -1,5 +1,5 @@
 {
-  "version": 1796133516861,
+  "version": 1796246556576,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -304,10 +304,6 @@
     {
       "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
       "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
-    },
-    {
-      "name": "spraute_engine-lite-1.11.3-neoforge-1.21.1.jar",
-      "sha256": "c6213954e508e8752d922577a018e544a5e8117e3dae526268cf9672288fa762"
     },
     {
       "name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
