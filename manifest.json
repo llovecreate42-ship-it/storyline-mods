@@ -1,5 +1,5 @@
 {
-  "version": 1796331695152,
+  "version": 1796331698794,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -311,7 +311,7 @@
     },
     {
       "name": "story_mod-1.0.2.jar",
-      "sha256": "c8712fa2d875d2a8b0fbc3d43115cb24d8f1a73fb05f18ec7a57d36bba2413b0"
+      "sha256": "c0e43810d3f48f937851188fdff57eaa0601550eba56d270a66f95701dc65b85"
     },
     {
       "name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
