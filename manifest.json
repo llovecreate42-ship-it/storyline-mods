@@ -1,5 +1,5 @@
 {
-  "version": 1796382167695,
+  "version": 1796384172425,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -308,10 +308,6 @@
     {
       "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
       "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
-    },
-    {
-      "name": "story_mod-1.4.1.jar",
-      "sha256": "55ae7e5f9eabcd883208b096366406f9fb779ab30b397814782be1685b11d92a"
     },
     {
       "name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
