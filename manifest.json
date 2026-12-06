@@ -1,5 +1,5 @@
 {
-  "version": 1796578720926,
+  "version": 1796578853864,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -40,10 +40,6 @@
     {
       "name": "cinecreate-0.1.1-neoforge-1.21.1.jar",
       "sha256": "d2b302188b1b4c7cc954836547ec6579a39614ca18b6c692b410eeea506d9437"
-    },
-    {
-      "name": "Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar",
-      "sha256": "4a6bb18685bb8adbd2ee08a242b08088dbd5d9ddf0bf1c3d140269107ba4d7c5"
     },
     {
       "name": "cloth-config-15.0.140-neoforge.jar",
