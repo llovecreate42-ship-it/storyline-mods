@@ -1,5 +1,5 @@
 {
-  "version": 1796578853864,
+  "version": 1796578911741,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -36,10 +36,6 @@
     {
       "name": "Chunky-NeoForge-1.4.23.jar",
       "sha256": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274"
-    },
-    {
-      "name": "cinecreate-0.1.1-neoforge-1.21.1.jar",
-      "sha256": "d2b302188b1b4c7cc954836547ec6579a39614ca18b6c692b410eeea506d9437"
     },
     {
       "name": "cloth-config-15.0.140-neoforge.jar",
