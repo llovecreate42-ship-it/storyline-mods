@@ -1,5 +1,5 @@
 {
-  "version": 1796581266089,
+  "version": 1796581364722,
   "mods": [
     {
       "name": "Apotheosis-1.21.1-8.9.0.jar",
@@ -108,6 +108,10 @@
     {
       "name": "dupefix-1.21.1-1.3.0.jar",
       "sha256": "899e6fa7c5263335f998631a968a990c8f2c6d2741365ab01201d28a7038ccd5"
+    },
+    {
+      "name": "e4all-neoforge-2.3.0.jar",
+      "sha256": "9b00ae63f5c0678de08d9e1eefb578703295be9bd4414d5e0450fc30fc9f468b"
     },
     {
       "name": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
